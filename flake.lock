@@ -341,17 +341,17 @@
         "rust-overlay": "rust-overlay_6"
       },
       "locked": {
-        "lastModified": 1793275969,
-        "narHash": "sha256-gAdkGu1Y0cxd9JJfvdLI7+cAynsI/hH5ayAI+Kdu9d8=",
+        "lastModified": 1796395866,
+        "narHash": "sha256-qCuGcWTFdROwPNnRShiTjHrm4Sv/b+pJafb/X1LhCOQ=",
         "owner": "logos-blockchain",
         "repo": "lez-programs",
-        "rev": "543563af88b5638e308a981106fd821690227011",
+        "rev": "42deec6673905f6516e427defa768e1bba2f1c8f",
         "type": "github"
       },
       "original": {
         "owner": "logos-blockchain",
         "repo": "lez-programs",
-        "rev": "543563af88b5638e308a981106fd821690227011",
+        "rev": "42deec6673905f6516e427defa768e1bba2f1c8f",
         "type": "github"
       }
     },
