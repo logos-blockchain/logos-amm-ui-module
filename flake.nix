@@ -16,7 +16,7 @@
     # The monorepo that actually builds this module — CI fetches it to build
     # `.#lgx-portable`. Pinned to a specific lez-programs lez-v0.2.x commit for a
     # reproducible release; bump the rev (and re-lock) to publish a newer build.
-    lez_programs.url = "github:logos-blockchain/lez-programs?rev=42deec6673905f6516e427defa768e1bba2f1c8f";
+    lez_programs.url = "github:logos-blockchain/lez-programs?rev=d0db0a27bd5955343ae464af3f7e161391aaf32d";
   };
 
   # Re-expose the monorepo's AMM UI-module LGX under the bare attribute names the
